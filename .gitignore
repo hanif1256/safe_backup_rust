@@ -1,0 +1,11 @@
+# Rust build output
+target/
+
+# Logs
+logfile.txt
+
+# Temporary files
+*.tmp
+
+# Backup files
+*.bak
